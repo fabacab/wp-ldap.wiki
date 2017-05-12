@@ -1,0 +1,1 @@
+This wiki is an easy scratchpad for documenting configs, unusual setups, and so on. Common needs will ultimately be automated as part of this plugin or, perhaps, elsewhere.
